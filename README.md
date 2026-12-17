@@ -1,4 +1,3 @@
-README.md
 Meu Portfólio — Daniella Martins
 
 Sobre o projeto
